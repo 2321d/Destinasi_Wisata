@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*smooth scroll*/
+html {
+    scroll-behavior: smooth;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    overflow-x: hidden;
+  }
+
+  span {
+    color: #327497;
+  }
+  
+.navbar {
+  display: flex;
+  background-color: rgba(1, 1, 1, 0.676);
+  border-bottom: 1px solid #34495e;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+  backdrop-filter: blur(3px);
+}
+  
+  .navbar-brand {
+    font-weight: bold;
+    color: #2c3e50;
+  }
+  
+  .navbar-nav .nav-link {
+    font-size: 1.1rem;
+    padding-right: 1.5rem;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: url('img/hero.jpg') no-repeat center center/cover;
+    height: 100vh;
+    color: #ffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .hero h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  
+  .hero p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  .hero .btn {
+    background-color: rgba(1, 1, 1, 0.676);
+    color: #fff;
+    padding: 0.75rem 2rem;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .hero .btn:hover {
+    background-color: #c0392b;
+  }
+  
+  /* Tentang Kami */
+  .about {
+    padding: 4rem 0;
+    background-color: #101010;
+  }
+  
+  .about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #34495e;
+  }
+  
+  .about p {
+    font-size: 1.1rem;
+    color: white;
+  }
+  
+  .about img {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  /* Filosofi */
+  .filosofi {
+    padding: 4rem 0;
+    background-color: #151515;
+  }
+
+  .filosofi h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #34495e;
+  }
+
+  .filosofi p {
+    font-size: 1.1rem;
+    color: #ffff;
+  }
+
+  .filosofi img{
+    max-width: 100%;
+    border-radius: 10px;
+  }
+  
+  /*Destinasi*/
+
+  .destinasi {
+    background-color: #101010;
+    padding-top: 10px;
+  }
+
+  .container .h2 {
+    color: #34495e;
+  }
+
+  .container .paraf {
+    font-size: 1.3rem;
+    color: #ffff;
+  }
+
+  .card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    border: none;
+    margin-top: 25px;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card-img-top {
+    border-radius: 10px 10px 0 0;
+    height: 200px;
+  }
+  
+  .card-title {
+    font-size: 1.25rem;
+    color: #ffff;
+  }
+  
+  .card-text {
+    color: #ffff;
+  }
+
+  .card-body .pesan {
+    border: 1px solid #34495e;
+    background-color: #587c9fcc;
+    padding: 7px 7px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #ffff;
+  }
+
+  /* Services */
+.service-kami {
+  background-color: #101010;
+}
+
+.service-kami h2 {
+  color: #34495e;
+}
+
+.service-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.service-box img {
+  width: 100%;
+  height: 180px;
+  transition: transform 0.3s ease-in-out;
+
+}
+
+.service-box:hover img {
+  transform: scale(1.1);
+}
+
+.service-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service-overlay h5 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+  /*Panduan*/
+  .panduan {
+    background-color: #191919;
+  }
+  .panduan h2 {
+    color: #34495e;
+  }
+
+  .panduan p {
+    color: #ffff;
+    font-size: 20px;
+  }
+  .panduan .card {
+    background-color: #586e84;
+    color: #ffff;
+  }
+  
+  
+  /* Contact */
+  .contact {
+    background-color: #151515;
+  }
+
+  .contact h2 {
+    color: #34495e;
+  }
+
+.contact h5,
+.contact p,
+.contact .list-unstyled {
+    color: #ffff;
+}
+
+  .contact iframe {
+    width: 100%;
+    height: 67%;
+  }
+
+  .contact-form {
+    background-color: #202020;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .contact-form .form-group label {
+    color: #ffff;
+  }
+  
+  .contact-form .form-group input,
+  .contact-form .form-group textarea {
+    border-radius: 25px;
+    border: 1px solid white;
+    padding: 1rem;
+
+  }
+  
+  .contact-form .submit {
+    background-color: #ffff;
+    border-color: #ffff;
+    border-radius: 25px;
+  }
+  
+  .contact-form .btn:hover {
+    background-color: #909090;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 1.5rem 0;
+  }
+  
+  footer p {
+    margin: 0;
+    font-size: 1rem;
+  }
+  
